@@ -1,5 +1,7 @@
 # dependent-proof-search
 
+> **Archived:** This standalone repository is archived. Canonical development for `dependent-proof-search` has moved to the [`TharkunAB/dependent-plugins`](https://github.com/TharkunAB/dependent-plugins/tree/main/dependent-proof-search) monorepo.
+
 `dependent-proof-search` provides a GHC hole-fit plugin (`Dependent.Plugin.ProofSearch`) for bounded backward-chaining proof synthesis and subgoal refinement in Dependent Haskell (`-XDependentTypes`).
 
 ## Overview
